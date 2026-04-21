@@ -1,0 +1,131 @@
+# ----------------------
+
+# Node.js
+
+# ----------------------
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ----------------------
+
+# Logs
+
+# ----------------------
+
+logs/
+*.log
+*.out
+*.err
+
+# ----------------------
+
+# Runtime data
+
+# ----------------------
+
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ----------------------
+
+# Environment variables
+
+# ----------------------
+
+.env
+.env.*
+!.env.example
+
+# ----------------------
+
+# Build / Dist
+
+# ----------------------
+
+dist/
+build/
+.tmp/
+temp/
+
+# ----------------------
+
+# TypeScript
+
+# ----------------------
+
+*.tsbuildinfo
+
+# ----------------------
+
+# Coverage / Tests
+
+# ----------------------
+
+coverage/
+.nyc_output/
+
+# ----------------------
+
+# Database
+
+# ----------------------
+
+*.sqlite
+*.sqlite3
+*.db
+temp/*.db
+
+# ----------------------
+
+# Knex
+
+# ----------------------
+
+migrations/*.js
+seeds/*.js
+
+# ----------------------
+
+# IDEs / Editors
+
+# ----------------------
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# ----------------------
+
+# OS Files
+
+# ----------------------
+
+.DS_Store
+Thumbs.db
+
+# ----------------------
+
+# Docker
+
+# ----------------------
+
+.dockerignore
+
+# ----------------------
+
+# Misc
+
+# ----------------------
+
+*.tgz
+*.bak
+*.tmp
